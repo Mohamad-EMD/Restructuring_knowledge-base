@@ -1,5 +1,13 @@
 # Working one module at a time
 
+## Context for every writer
+
+Read the applicable library and module guides first. Then read [the philosophy](../../../PHILOSOPHY.md) once in each fresh writing session, followed by the [skill](../SKILL.md) and this workflow. Every writer needs this context, including one taking over a partly completed module. The reader wants a fast first pass, a clear explanation where knowledge is missing and a reliable reference later.
+
+**When coordinating sessions**, give each writer a private handoff with the exact repository, module folder, working branch or baseline, permitted save actions, reviewed kit revision and progress location. Use the [continuation template](../../../PROMPTS.md#continue-in-independent-sessions). Include the purpose and direct path to the philosophy. Keep handoffs outside library instruction files. Assume no shared chat history.
+
+**For each file**, decide what the reader needs to learn and where the current explanation falls short. Choose the treatment independently. The work queue establishes order and records progress. It never dictates a page layout or how much text to rewrite.
+
 ## Boundaries and first run
 
 The target is the owner's original private module. The method and tools live outside it. Use a local checkout or a connected repository with write access. Never transfer private material, filenames, prompts, logs or state into this public kit. Keep scratch files private. No paid services or new external research are needed.
@@ -8,7 +16,7 @@ Read the applicable instructions without changing them. No setup step edits an i
 
 **First active run.** Confirm the baseline revision and existing edits. With a checkout, keep the tools in a separate folder and inspect the scripts before running them. When the owner asks for setup across the library, a read-only inventory can cover all modules. Make content changes only within the assigned module. Let each other module initialise progress on its own first completed item.
 
-**Subsequent runs.** Read the local guide, progress and next source. Skip other modules. A fresh session needs no prior chat. Work in small batches, typically two to four items or one long course. Finish a coherent item before changing contexts. Avoid promises about account capacity or elapsed time. Estimate from accepted work.
+**Subsequent runs.** After the session reading above, check the module’s own progress and next source. Skip other modules. A fresh session needs no prior chat. Work in small batches, typically two to four items or one long course. Finish a coherent item before changing contexts. Avoid promises about account capacity or elapsed time. Estimate from accepted work.
 
 ## Find the next file
 

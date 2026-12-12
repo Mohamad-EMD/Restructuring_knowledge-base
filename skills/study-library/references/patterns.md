@@ -1,6 +1,6 @@
 # Choosing the right reading structure
 
-Use one pattern at a time. The examples below are fictional. Adapt the reasoning to the supplied source. Keep its language, dates, terms and limitations wherever precision matters.
+Start with the reader’s goal in [the philosophy](../../../PHILOSOPHY.md). Choose, combine or omit these patterns according to the specific lesson or course. The examples below are fictional. Adapt the reasoning to the supplied source. Keep its language, dates, terms and limitations wherever precision matters.
 
 ## A technical decision
 
@@ -77,7 +77,7 @@ Replace the middle column with working links to every member of the real unit. F
 
 ## Markdown for the built-in preview
 
-Keep the page readable as plain text. Use an optional short context line before the title, one opening paragraph, one blockquote for the central idea and a compact line of real section links. Use ordinary headings and tables of two or three columns where practical. Place detailed evidence tables in Reference if they interrupt the explanation.
+Keep the page readable as plain text. For a longer lesson, a short introduction, a callout for the central idea or a compact line of section links can help. Use only the elements that improve this page. Use ordinary headings and tables of two or three columns where practical. Place detailed evidence tables in Reference if they interrupt the explanation.
 
 ```markdown
 <details>

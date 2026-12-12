@@ -1,37 +1,47 @@
 # Session handoff
 
-Replace the placeholders **in the private chat**. Do not paste library content here. Use a session with repository access. Send the first two messages to the same session, waiting for the first answer. For reproducible work, use the same reviewed method revision in every session.
+Send prompts 1 and 2 in order to the **same fresh session** with repository access. Wait for the first assessment. Fill in placeholders in private. Use one reviewed kit revision for the coordinator and every module writer. Keep private details and content out of this public repository.
 
 ## 1 · Understand the library
 
 ```text
-Open <PRIVATE_LIBRARY> read-only. First read its root instructions and identify the independent modules from the directory tree. Read the selected module's guide and only the relevant sections of the other guides needed to understand layout differences.
+Open <PRIVATE_LIBRARY> in read-only mode. Read its existing root instructions first. Identify the independent modules from the tree. Read the guide for <FIRST_MODULE> and sample the other guides where their layouts differ.
 
-I am returning to work after time away. I need to move quickly through familiar material, catch up on gaps and use the library as a reliable reference later. I read mostly on a laptop in VS Code Markdown preview.
+I am returning to the market after several years away from day-to-day work. I have prior experience and want to build a one-person business. I need to move quickly through familiar ground, discover what I missed, slow down for unfamiliar ideas and find precise answers later. I mainly use VS Code Markdown preview on a laptop.
 
-Inspect a small sample of contrasting lessons, one full course note, one outline and how a lesson links to research and appendices. Use filenames and selected sections for the rest. Do not read the entire library. Explain the structure, what makes the reading difficult, what must survive a rewrite, and any constraints on independent module work.
+Use filenames and targeted excerpts to conserve context. Inspect two contrasting lessons, a full course note and an outline. Trace one lesson to its research and appendices. Do not read the entire library.
 
-Do not change files, instructions, settings or Git history. Do not open the restructuring kit yet. Stop after the assessment.
+Explain the structure, the differences that affect independent module work, and what must survive a rewrite. Show me one specific passage where a reader might struggle and explain why. Distinguish what you inspected from what you inferred.
+
+Stay in the original library. Do not open the restructuring kit, design a solution, modify files, change settings or write Git history. Stop after your assessment.
 ```
 
-## 2 · Begin the first module
+## 2 · Begin restructuring
 
 ```text
-Use <REVIEWED_KIT_REVISION> as my external restructuring method. Read its README, skills/study-library/SKILL.md and references/workflow.md. Use the relevant examples in references/patterns.md.
+Now use <REVIEWED_KIT_REVISION> as the external method. Read README.md, PHILOSOPHY.md, skills/study-library/SKILL.md and skills/study-library/references/workflow.md in order. Use the relevant sections of references/patterns.md as needed. Review the tools before using them.
 
-Start work in <EXACT_MODULE> in the original private library. Leave all existing instruction files byte-for-byte unchanged. Never add an instruction file, override, redirect or embedded prompt to that library. Do not copy private content into the public kit.
+Work in the original private library. Keep every instruction file byte-for-byte unchanged. Never add an override, redirect, prompt or instruction file there. Keep the method external and all private content and progress private.
 
-Check the queue and existing edits. If this is the first run, record the baseline and confirm that the independent module layouts are supported from paths alone. Use the existing Markdown format. Start now with the next small batch of real content, including a substantive lesson. Apply light edits where sufficient. Preserve source paths, evidence, cases, multilingual terms, linked appendices, tasks and course access limits. Write a unit briefing only when the unit is ready.
+I need fast catch-up, genuine understanding and a reference I can trust later. Think through every lesson and course independently. Identify the reader's intended outcome, the hardest point, the best teaching order and what would change the answer. Keep strong passages. Expand difficult ideas. Choose the structure that serves this specific page. Preserve evidence, qualifications, cases, translations, tasks, links and course access limits. Do not start new research.
 
-Use the agreed private working location and only the save permissions I explicitly give. Keep progress as data within this module. Verify the batch, check the diff for instruction changes, and report what was saved, checks actually run, unresolved issues and the next exact file. Do not stop at a proposal.
+Confirm module layouts from paths and existing guides without loading the entire library. Establish an independent private handoff for each module. Every fresh writer must read the library instructions first and then the philosophy once, followed by the skill and workflow at the same revision. Assume no shared chat history. Supply the handoffs in your reply, outside the library.
+
+Begin real work now in <FIRST_MODULE>. Check existing work and the module's progress. Complete the next small batch including a substantive lesson, using the existing filenames and Markdown preview. Maintain affected references and appendices. Write a briefing only when its unit is ready.
+
+Use <WORKING_BRANCH> and <SAVE_POLICY>. Verify the revised content against its sources. Check that instruction files and unrelated work are unchanged. Report what was saved, checks actually run, any unresolved issues and the next path. Stop after this batch for review.
 ```
 
 ## Continue in independent sessions
 
-If your client supports saved project instructions, save the following outside the library for each module. Set the exact module folder, method revision, working branch and save policy once. Open the intended module and send **Continue** to initiate the task. Otherwise send the block as the opening message. Merely opening a folder does not start a chat task.
+The coordinator can fill in this short message privately for each module. Save it as project context outside the library if the client supports it. Then send **Continue** to begin a task. Otherwise use the message itself to start a fresh session.
 
 ```text
-This project is assigned only <EXACT_MODULE> in <PRIVATE_LIBRARY> on <WORKING_BRANCH>. When I start or continue restructuring, read the applicable library and module guides first, unchanged. Then read <REVIEWED_KIT_REVISION>/skills/study-library/SKILL.md and its workflow. Keep all instructions external to the library. Use only this module's queue, content, local research, appendices and progress. Start at the next pending item and complete a verified batch. Preserve unrelated work. Apply <SAVE_POLICY>. Report the saved revision or local status, any holds and next path. An explicit read-only request takes priority.
+Work only in <EXACT_MODULE> of <PRIVATE_LIBRARY> on <WORKING_BRANCH>. Follow <SAVE_POLICY>. Read applicable root and module instructions in place first. Never modify or add library instruction files.
+
+Use <REVIEWED_KIT_REVISION>. Read PHILOSOPHY.md once in this fresh session, then skills/study-library/SKILL.md and skills/study-library/references/workflow.md. I am catching up after time away. Help me recognise gaps quickly, understand difficult ideas and recover precise answers later. Decide how to teach each file independently.
+
+Check this module's .study-progress.json if present. Start or resume at the next pending item and finish a verified batch. Keep module data private. Report the saved revision or local status, holds and next path. Respect any explicit read-only request.
 ```
 
-For parallel sessions, give each a distinct module and the same reviewed method. Reserve any root preview setup for the initial session. No shared conversation, cross-module content or central progress file is needed.
+[Reader and purpose](PHILOSOPHY.md) · [Writing skill](skills/study-library/SKILL.md) · [Module workflow](skills/study-library/references/workflow.md)
