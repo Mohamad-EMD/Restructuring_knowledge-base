@@ -1,0 +1,83 @@
+/* Reading styles for the built-in VS Code Markdown preview. Offline, no fonts to install. */
+html { padding: 0; }
+body {
+  --study-loaded: yes;
+  --paper: var(--vscode-editor-background, #fff);
+  --ink: var(--vscode-editor-foreground, #263240);
+  --sea: #006f66;
+  --link: #155f93;
+  --quiet: color-mix(in srgb, var(--ink) 76%, var(--paper));
+  --rule: color-mix(in srgb, var(--ink) 19%, var(--paper));
+  --wash: color-mix(in srgb, var(--sea) 7%, var(--paper));
+  --soft: color-mix(in srgb, var(--ink) 4%, var(--paper));
+  --size: max(16px, var(--markdown-font-size, 14px));
+  margin: 0 auto;
+  box-sizing: border-box;
+  max-width: calc(48em + 2 * clamp(18px, 5vw, 56px));
+  padding: 2.1em clamp(18px, 5vw, 56px) 4.5em;
+  font-family: var(--markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif);
+  color: var(--ink);
+  background: var(--paper);
+  font-size: var(--size);
+  line-height: 1.68;
+  overflow-wrap: anywhere;
+  text-rendering: optimizeLegibility;
+}
+body.vscode-dark { --sea: #77d9bf; --link: #97cafa; }
+body.vscode-high-contrast, body.vscode-high-contrast-light {
+  --sea: var(--vscode-textLink-foreground, currentColor);
+  --link: var(--vscode-textLink-foreground, currentColor);
+  --rule: currentColor;
+}
+body h1, body h2, body h3, body h4 { border: 0; text-wrap: balance; letter-spacing: -.022em; padding: 0; }
+body h1 {
+  font: 700 clamp(1.85em, 3.5vw, 2.55em)/1.14 Georgia, "Iowan Old Style", "DejaVu Serif", serif;
+  margin: .34em 0 .46em;
+  letter-spacing: -.032em;
+}
+body h2 { margin: 1.65em 0 .68em; padding-top: .83em; border-top: 1px solid var(--rule); font-size: 1.39em; line-height: 1.28; font-weight: 650; }
+body h3 { font-size: 1.12em; margin: 1.45em 0 .55em; color: var(--sea); line-height: 1.36; }
+body p { margin: 0 0 .94em; }
+body p:has(+ h1) { color: var(--sea); text-transform: uppercase; font-size: .78em; letter-spacing: .09em; font-weight: 600; margin-bottom: .75em; }
+body h1 + p { font-size: 1.11em; line-height: 1.58; }
+body a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: .19em; }
+body a:hover, body a:focus-visible { text-decoration-color: currentColor; }
+body strong { font-weight: 650; }
+body blockquote {
+  margin: 1.35em 0 1.1em;
+  border: 0;
+  border-left: .21em solid var(--sea);
+  background: var(--wash);
+  color: var(--ink);
+  padding: .9em 1.16em;
+  border-radius: 0 .36em .36em 0;
+}
+body blockquote > :last-child { margin-bottom: 0; }
+body h1 + p + blockquote { font-weight: 500; }
+body h1 + p + blockquote + p { font-size: .89em; color: var(--quiet); line-height: 1.85; }
+body ul, body ol { padding-inline-start: 1.5em; }
+body li { margin-bottom: .46em; padding-inline-start: .22em; }
+body li::marker { color: var(--sea); font-weight: 650; }
+body pre, body code { font-size: .92em; }
+body :not(pre) > code { background: var(--soft); padding: .1em .25em; border-radius: .22em; color: inherit; }
+body pre { overflow: auto; max-width: 100%; }
+body table { font-size: .92em; line-height: 1.54; width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin: 1em 0 1.45em; }
+body table th, body table td { padding: .63em .75em; vertical-align: top; text-align: start; border-bottom: 1px solid var(--rule); border-top: 0; overflow-wrap: anywhere; }
+body table th { background: var(--wash); font-weight: 650; }
+body table tr:nth-child(even) { background: var(--soft); }
+body table td:first-child { font-weight: 550; }
+body [dir="rtl"] { unicode-bidi: isolate; font-family: "Segoe UI", Tahoma, "DejaVu Sans", sans-serif; font-size: 1.08em; }
+body details { margin: .48em 0; }
+body details summary { cursor: pointer; font-weight: 600; padding: .62em .78em; border-radius: .28em; background: var(--soft); }
+body details summary::marker { color: var(--sea); }
+body details[open] summary { margin-bottom: .85em; background: var(--wash); }
+body hr { border: 0; border-top: 1px solid var(--rule); margin: 1.7em 0; }
+@media (max-width: 680px) {
+  body { padding: 1.2em 18px 3em; --size: max(15px, var(--markdown-font-size, 14px)); }
+  body table th, body table td { padding: .48em .42em; }
+}
+@media print {
+  body { --paper: white; --ink: black; --link: black; --sea: #244940; max-width: none; padding: 0; }
+  body h2, body h3, body h4 { break-after: avoid; }
+  body tr, body blockquote { break-inside: avoid; }
+}
